@@ -1,0 +1,14 @@
+
+> customer-rewards-app@1.0.0 test:run
+> vitest run --environment jsdom
+
+
+ RUN  v3.2.4 /Users/ayushgup/Documents/Personal/customer-rewards-app
+
+ ✓ src/__tests__/rewards.test.js (6 tests) 2ms
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  13:44:59
+   Duration  654ms (transform 19ms, setup 0ms, collect 17ms, tests 2ms, environment 269ms, prepare 68ms)
+
